@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carnicería J. Carles – Granollers | Calidad Artesana en Cortes Latinoamericanos</title>
+  <meta name="description" content="Carnicería familiar en Granollers (Barcelona). Especialistas en cortes latinoamericanos: entraña, asado de tira, vacío, churrasco. Abiertos todos los días de 9:00 a 14:30." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-main">J. Carles</span>
+        <span class="logo-sub">Carnicería · Granollers</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#productos" class="nav-link">Productos</a></li>
+        <li><a href="#especialidad" class="nav-link">Especialidad</a></li>
+        <li><a href="#por-que" class="nav-link">¿Por Qué Nosotros?</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        <li><a href="tel:+34616135902" class="nav-cta">616 13 59 02</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Mobile nav panel -->
+  <div class="nav-panel" id="navPanel" role="dialog" aria-label="Menú de navegación">
+    <button class="nav-panel-close" id="navPanelClose" aria-label="Cerrar menú">&times;</button>
+    <ul class="nav-panel-links">
+      <li><a href="#nosotros" class="nav-panel-link">Nosotros</a></li>
+      <li><a href="#productos" class="nav-panel-link">Productos</a></li>
+      <li><a href="#especialidad" class="nav-panel-link">Especialidad</a></li>
+      <li><a href="#por-que" class="nav-panel-link">¿Por Qué Nosotros?</a></li>
+      <li><a href="#contacto" class="nav-panel-link">Contacto</a></li>
+    </ul>
+    <a href="tel:+34616135902" class="nav-panel-cta">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg>
+      616 13 59 02
+    </a>
+    <div class="nav-panel-hours">
+      <strong>Horario</strong><br />Todos los días · 9:00–14:30
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Granollers · Barcelona</p>
+      <h1 class="hero-title">La Carnicería<br /><em>de Toda la Vida</em></h1>
+      <p class="hero-subtitle">Carnes frescas de primera calidad. Especialistas en cortes latinoamericanos. Negocio familiar con pasión por el buen producto.</p>
+      <div class="hero-badges">
+        <span class="hero-badge">Familia desde el primer día</span>
+        <span class="hero-badge">Cortes Latinoamericanos</span>
+        <span class="hero-badge">Abierto todos los días</span>
+      </div>
+      <div class="hero-actions">
+        <a href="tel:+34616135902" class="btn btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg>
+          Llámanos
+        </a>
+        <a href="#productos" class="btn btn-secondary">Ver Productos</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-image-col">
+          <div class="nosotros-image-frame">
+            <div class="nosotros-image-inner">
+              <div class="nosotros-svg-art">
+                <!-- Decorative butcher illustration -->
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="300" height="300" fill="#3E2723"/>
+                  <!-- Meat cut decorative shape -->
+                  <ellipse cx="150" cy="150" rx="90" ry="70" fill="#8B1A1A" opacity="0.6"/>
+                  <ellipse cx="150" cy="150" rx="65" ry="48" fill="#C0392B" opacity="0.7"/>
+                  <!-- Knife illustration -->
+                  <rect x="85" y="100" width="130" height="12" rx="6" fill="#FAF3E0" opacity="0.9" transform="rotate(-30 150 150)"/>
+                  <rect x="210" y="140" width="25" height="20" rx="4" fill="#5D4037" opacity="0.9" transform="rotate(-30 150 150)"/>
+                  <!-- Stars / quality marks -->
+                  <circle cx="60" cy="60" r="3" fill="#FAF3E0" opacity="0.4"/>
+                  <circle cx="240" cy="60" r="3" fill="#FAF3E0" opacity="0.4"/>
+                  <circle cx="60" cy="240" r="3" fill="#FAF3E0" opacity="0.4"/>
+                  <circle cx="240" cy="240" r="3" fill="#FAF3E0" opacity="0.4"/>
+                  <!-- Central emblem text -->
+                  <text x="150" y="245" text-anchor="middle" font-family="serif" font-size="14" fill="#FAF3E0" opacity="0.7" letter-spacing="3">DESDE EL PRIMER DÍA</text>
+                </svg>
+              </div>
+              <div class="nosotros-badge-floater">
+                <span class="floater-num">+20</span>
+                <span class="floater-text">años de<br />experiencia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nosotros-text-col">
+          <p class="section-eyebrow">Nuestra Historia</p>
+          <h2 class="section-title">Una Familia,<br />Una Pasión</h2>
+          <div class="decorative-line"></div>
+          <p class="nosotros-lead">En Carnicería J. Carles llevamos años sirviendo a los vecinos de Granollers con la misma ilusión del primer día: ofrecerte la mejor carne, cortada con cariño y conocimiento.</p>
+          <p class="nosotros-body">Somos un negocio familiar comprometido con la calidad y la frescura. Cada pieza que encuentras en nuestro mostrador llega seleccionada con criterio: sabemos lo que buscas porque somos tus vecinos, tu carnicería de confianza.</p>
+          <p class="nosotros-body">Nuestra especialidad son los <strong>cortes latinoamericanos</strong> — entraña, asado de tira, vacío, churrasco y más — productos que hemos incorporado con auténtica dedicación para satisfacer a toda la comunidad de Granollers.</p>
+          <div class="nosotros-values">
+            <div class="nosotros-value">
+              <div class="value-icon">🥩</div>
+              <div class="value-text">
+                <strong>Frescura diaria</strong>
+                <span>Producto fresco cada mañana</span>
+              </div>
+            </div>
+            <div class="nosotros-value">
+              <div class="value-icon">👨‍👩‍👧</div>
+              <div class="value-text">
+                <strong>Negocio familiar</strong>
+                <span>Trato cercano y de confianza</span>
+              </div>
+            </div>
+            <div class="nosotros-value">
+              <div class="value-icon">🌎</div>
+              <div class="value-text">
+                <strong>Especialidad latina</strong>
+                <span>Cortes auténticos latinoamericanos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTOS ===== -->
+  <section class="productos" id="productos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow section-eyebrow--light">Lo que ofrecemos</p>
+        <h2 class="section-title section-title--light">Nuestros Productos</h2>
+        <div class="decorative-line decorative-line--center decorative-line--light"></div>
+        <p class="section-intro">Carnes frescas de primera calidad, seleccionadas cada día para tu mesa.</p>
+      </div>
+      <div class="productos-grid">
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🐄</div>
+          <h3 class="producto-nombre">Ternera</h3>
+          <p class="producto-desc">Filetes, entrecots, redondo, aguja, falda y más. Cortes tiernos y sabrosos para todos los platos.</p>
+        </article>
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🐷</div>
+          <h3 class="producto-nombre">Cerdo</h3>
+          <p class="producto-desc">Costillas, panceta, lomo, secreto, solomillo y todo el cerdo ibérico que tu receta necesita.</p>
+        </article>
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🐑</div>
+          <h3 class="producto-nombre">Cordero</h3>
+          <p class="producto-desc">Pierna, paletilla, chuletas y costillar. Ideal para el horno o la brasa del fin de semana.</p>
+        </article>
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🐔</div>
+          <h3 class="producto-nombre">Pollo</h3>
+          <p class="producto-desc">Pollo entero, muslos, pechugas y alitas. Fresco, de calidad, a punto para cocinar.</p>
+        </article>
+
+        <article class="producto-card producto-card--featured">
+          <div class="featured-ribbon">Especialidad</div>
+          <div class="producto-icon" aria-hidden="true">🌎</div>
+          <h3 class="producto-nombre">Cortes Latinoamericanos</h3>
+          <p class="producto-desc">Entraña, asado de tira, vacío, churrasco, matambre y más. Nuestra pasión y especialidad.</p>
+          <a href="#especialidad" class="producto-link">Ver más &rarr;</a>
+        </article>
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🧆</div>
+          <h3 class="producto-nombre">Embutidos</h3>
+          <p class="producto-desc">Chorizo criollo, longanizas, chorizos artesanos y una variedad de embutidos seleccionados.</p>
+        </article>
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🔥</div>
+          <h3 class="producto-nombre">Preparados para Asar</h3>
+          <p class="producto-desc">Todo listo para la barbacoa: brochetas, pinchos, costillas marinadas y preparados de la casa.</p>
+        </article>
+
+        <article class="producto-card">
+          <div class="producto-icon" aria-hidden="true">🍔</div>
+          <h3 class="producto-nombre">Hamburguesas Artesanas</h3>
+          <p class="producto-desc">Elaboradas en el día con carne picada fresca. Sin conservantes, con todo el sabor auténtico.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ESPECIALIDAD LATINA ===== -->
+  <section class="especialidad" id="especialidad">
+    <div class="especialidad-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Nuestra Especialidad</p>
+        <h2 class="section-title">Cortes Latinoamericanos</h2>
+        <div class="decorative-line decorative-line--center"></div>
+        <p class="section-intro section-intro--dark">Somos apasionados de la cultura del asado y la parrilla. En J. Carles encontrarás los cortes que hacen grande la cocina latinoamericana — cortados con precisión, listos para la brasa.</p>
+      </div>
+
+      <div class="cortes-grid">
+
+        <article class="corte-card">
+          <div class="corte-header">
+            <div class="corte-num">01</div>
+            <h3 class="corte-nombre">Entraña</h3>
+          </div>
+          <p class="corte-desc">El corte estrella de la parrilla argentina. Sabrosa, jugosa y con una textura única que enamora a los amantes de la brasa. Se cocina vuelta y vuelta a fuego vivo.</p>
+          <div class="corte-tags">
+            <span class="corte-tag">Parrilla</span>
+            <span class="corte-tag">Argentina</span>
+          </div>
+        </article>
+
+        <article class="corte-card">
+          <div class="corte-header">
+            <div class="corte-num">02</div>
+            <h3 class="corte-nombre">Asado de Tira</h3>
+          </div>
+          <p class="corte-desc">Las costillas cortadas transversalmente, icono del asado argentino. Requieren tiempo y fuego lento. El resultado: una carne de sabor profundo, tierna y con carácter.</p>
+          <div class="corte-tags">
+            <span class="corte-tag">Brasa lenta</span>
+            <span class="corte-tag">Clásico</span>
+          </div>
+        </article>
+
+        <article class="corte-card">
+          <div class="corte-header">
+            <div class="corte-num">03</div>
+            <h3 class="corte-nombre">Vacío</h3>
+          </div>
+          <p class="corte-desc">Corte de falda con sabor intenso y textura envolvente. Muy apreciado en Argentina y Uruguay. A la parrilla desarrolla toda su riqueza de matices.</p>
+          <div class="corte-tags">
+            <span class="corte-tag">Parrilla</span>
+            <span class="corte-tag">Intenso</span>
+          </div>
+        </article>
+
+        <article class="corte-card">
+          <div class="corte-header">
+            <div class="corte-num">04</div>
+            <h3 class="corte-nombre">Churrasco</h3>
+          </div>
+          <p class="corte-desc">Láminas finas de ternera o cerdo, perfectas para la plancha o parrilla rápida. El favorito de las familias latinoamericanas por su versatilidad y rapidez de cocción.</p>
+          <div class="corte-tags">
+            <span class="corte-tag">Plancha</span>
+            <span class="corte-tag">Rápido</span>
+          </div>
+        </article>
+
+        <article class="corte-card">
+          <div class="corte-header">
+            <div class="corte-num">05</div>
+            <h3 class="corte-nombre">Matambre</h3>
+          </div>
+          <p class="corte-desc">La pieza entre el cuero y las costillas. Fino, sabroso, ideal para rellenar, enrollar y cocinar a la brasa o al horno. Un tesoro de la gastronomía del Río de la Plata.</p>
+          <div class="corte-tags">
+            <span class="corte-tag">Horno / Brasa</span>
+            <span class="corte-tag">Relleno</span>
+          </div>
+        </article>
+
+        <article class="corte-card corte-card--cta">
+          <div class="corte-cta-inner">
+            <div class="corte-cta-icon" aria-hidden="true">🔥</div>
+            <h3 class="corte-cta-title">¿Buscas un corte especial?</h3>
+            <p class="corte-cta-desc">Pregúntanos. Podemos preparar y reservar el corte que necesitas para tu asado, fiesta o celebración.</p>
+            <a href="tel:+34616135902" class="btn btn-primary">Llama y pide tu corte</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Also offer -->
+      <div class="tambien-ofrecemos">
+        <p class="tambien-title">También ofrecemos productos latinos</p>
+        <div class="tambien-tags">
+          <span>Chorizo Criollo</span>
+          <span>Bife de Chorizo</span>
+          <span>Chuletón</span>
+          <span>Bistec</span>
+          <span>Costillas Cerdo</span>
+          <span>Queso Latino</span>
+          <span>Yuca</span>
+          <span>Plátano Macho</span>
+          <span>Maíz Mote</span>
+          <span>Bebidas Latinas</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POR QUÉ ELEGIRNOS ===== -->
+  <section class="porque" id="por-que">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow section-eyebrow--light">Razones para visitarnos</p>
+        <h2 class="section-title section-title--light">¿Por Qué Elegirnos?</h2>
+        <div class="decorative-line decorative-line--center decorative-line--light"></div>
+      </div>
+      <div class="porque-grid">
+
+        <div class="porque-card">
+          <div class="porque-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3 class="porque-titulo">Frescura Cada Día</h3>
+          <p class="porque-desc">Recibimos y preparamos el producto fresco cada mañana. Lo que ves en el mostrador está en su punto óptimo. Sin congelados, sin atajos.</p>
+        </div>
+
+        <div class="porque-card">
+          <div class="porque-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="porque-titulo">Tradición Familiar</h3>
+          <p class="porque-desc">Somos un negocio de barrio, con nombres y caras conocidas. Te asesoramos, te recomendamos el mejor corte y te tratamos como de la familia.</p>
+        </div>
+
+        <div class="porque-card">
+          <div class="porque-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3 class="porque-titulo">Corte a tu Medida</h3>
+          <p class="porque-desc">Cortamos como lo necesitas: grosor, peso, presentación. Si tienes una receta especial en mente, dinos cómo quieres la pieza y lo hacemos.</p>
+        </div>
+
+        <div class="porque-card">
+          <div class="porque-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3 class="porque-titulo">Calidad Reconocida</h3>
+          <p class="porque-desc">Nuestros clientes repiten porque notan la diferencia. La mejor carne, los mejores embutidos, las mejores hamburguesas artesanas de Granollers.</p>
+        </div>
+
+        <div class="porque-card">
+          <div class="porque-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="porque-titulo">Especialistas Latinos</h3>
+          <p class="porque-desc">Somos referencia en Granollers para la comunidad latinoamericana. Entraña, asado de tira, vacío… sabemos lo que buscas y cómo prepararlo.</p>
+        </div>
+
+        <div class="porque-card">
+          <div class="porque-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3 class="porque-titulo">Abiertos Todos los Días</h3>
+          <p class="porque-desc">De lunes a domingo, de 9:00 a 14:30. Festivos incluidos. Porque las ganas de comer bien no entienden de días de la semana.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO Y HORARIO ===== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Visítanos</p>
+        <h2 class="section-title">Horario y Contacto</h2>
+        <div class="decorative-line decorative-line--center"></div>
+      </div>
+
+      <div class="contacto-grid">
+        <!-- Info block -->
+        <div class="contacto-info">
+          <div class="info-block">
+            <div class="info-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-content">
+              <h3 class="info-label">Dirección</h3>
+              <p class="info-value">Camí Ramon Llull, 17<br />08401 Granollers (Barcelona)</p>
+              <a href="https://maps.google.com/?q=Carniceria+J+Carles+Granollers" target="_blank" rel="noopener" class="info-link">Cómo llegar &rarr;</a>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg>
+            </div>
+            <div class="info-content">
+              <h3 class="info-label">Teléfono</h3>
+              <p class="info-value"><a href="tel:+34616135902" class="phone-link">616 13 59 02</a></p>
+              <p class="info-note">También por WhatsApp</p>
+            </div>
+          </div>
+
+          <div class="info-block info-block--horario">
+            <div class="info-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="info-content">
+              <h3 class="info-label">Horario</h3>
+              <div class="horario-table">
+                <div class="horario-row horario-row--open">
+                  <span class="horario-dia">Todos los días</span>
+                  <span class="horario-horas">9:00 – 14:30</span>
+                  <span class="horario-status open">Abierto</span>
+                </div>
+                <div class="horario-row">
+                  <span class="horario-dia">Festivos</span>
+                  <span class="horario-horas">9:00 – 14:30</span>
+                  <span class="horario-status open">Abierto</span>
+                </div>
+              </div>
+              <div class="open-badge">
+                <span class="open-dot"></span>
+                Abierto todos los días del año
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="contacto-map">
+          <div class="map-wrapper">
+            <iframe
+              src="https://maps.google.com/maps?q=Carniceria+J+Carles+Granollers&z=15&output=embed"
+              width="100%"
+              height="350"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              title="Ubicación Carnicería J. Carles en Granollers"
+            ></iframe>
+          </div>
+          <div class="map-cta">
+            <a href="https://maps.google.com/?q=Carniceria+J+Carles+Camí+Ramon+Llull+17+Granollers" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Abrir en Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">J. Carles</div>
+            <p class="footer-tagline">La carnicería familiar de Granollers.<br />Calidad artesana, cortes latinoamericanos.</p>
+            <div class="footer-social">
+              <a href="https://www.instagram.com/carniceria_jcarles/" target="_blank" rel="noopener" aria-label="Instagram" class="social-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.facebook.com/joancarles24/" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Navegación</h4>
+            <ul class="footer-links">
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#productos">Productos</a></li>
+              <li><a href="#especialidad">Cortes Latinos</a></li>
+              <li><a href="#por-que">¿Por Qué Nosotros?</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Contacto</h4>
+            <ul class="footer-contact-list">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Camí Ramon Llull, 17<br />08401 Granollers
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg>
+                <a href="tel:+34616135902">616 13 59 02</a>
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Todos los días 9:00–14:30
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copy">&copy; 2025 Carnicería J. Carles · Granollers, Barcelona · Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
