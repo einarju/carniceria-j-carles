@@ -66,9 +66,34 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 /* ====================================================
    NAVBAR
    ==================================================== */
+.lang-bar {
+  background: #3E2723;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 2rem;
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 300;
+  height: 30px;
+}
+.lang-btn {
+  background: none; border: none;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.06em; cursor: pointer;
+  padding: 0.15rem 0.4rem; border-radius: 4px;
+  transition: color 0.2s; font-family: inherit;
+}
+.lang-btn.active { color: #fff; }
+.lang-btn:hover { color: rgba(255,255,255,0.85); }
+.lang-sep { color: rgba(255,255,255,0.25); font-size: 0.75rem; }
+
 .navbar {
   position: fixed;
-  top: 0;
+  top: 30px;
   left: 0;
   right: 0;
   height: var(--nav-height);
@@ -316,7 +341,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   z-index: 2;
   text-align: center;
   color: #fff;
-  padding: 120px 24px 80px;
+  padding: 150px 24px 80px;
   max-width: 780px;
 }
 
